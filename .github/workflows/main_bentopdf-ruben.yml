@@ -30,6 +30,9 @@ jobs:
         env:
           SIMPLE_MODE: 'true'
           VITE_BRAND_NAME: 'PDF Ruben'
+  
+      - name: Add server
+        run: cp azure-server.cjs dist/
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
